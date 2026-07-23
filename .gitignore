@@ -1,0 +1,46 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Environment & secrets
+.env
+.env.*
+*.local
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Databases
+*.db
+*.sqlite3
+
+# Test / coverage reports
+.pytest_cache/
+.coverage
+htmlcov/
+report/
+reports/
+allure-results/
+allure-report/
+
+# OS
+.DS_Store
+Thumbs.db
